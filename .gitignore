@@ -1,17 +1,24 @@
+gitignore
+
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
-
-# Virtual environments
 chatbotenv/
 venv/
 env/
 ENV/
 
-# Other common Python ignores
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn
+
+# Environment files
 .env
-*.egg-info/
-dist/
-build/
+.env.local
+.env.production
